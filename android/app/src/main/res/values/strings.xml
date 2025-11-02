@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_notification_channel_id">evently_updates</string>
+    <string name="default_notification_channel_name">Evently Updates</string>
+    <string name="google_maps_key">AIzaSyDAwVUVVyNcllDUg1sJqCEtV30hxA_poQs</string>
+</resources>
