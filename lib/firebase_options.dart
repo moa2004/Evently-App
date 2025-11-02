@@ -29,7 +29,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyD9m5JqTfzU4pr2nbGv_ufALs-AiwJPPXA',
+    apiKey: '',
     appId: '1:17050559753:web:5dcc6327efeea1bb2e5fd8',
     messagingSenderId: '17050559753',
     projectId: 'eventlyapp-c2790',
@@ -39,7 +39,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDAwVUVVyNcllDUg1sJqCEtV30hxA_poQs',
+    apiKey: '',
     appId: '1:17050559753:android:fa74e8ce414ef7392e5fd8',
     messagingSenderId: '17050559753',
     projectId: 'eventlyapp-c2790',
@@ -47,7 +47,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDGy5TTd-1el0NqN7rtxSELFzYmB09USv8',
+    apiKey: '',
     appId: '1:17050559753:ios:48ebe191a2ae90a32e5fd8',
     messagingSenderId: '17050559753',
     projectId: 'eventlyapp-c2790',
@@ -58,7 +58,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDGy5TTd-1el0NqN7rtxSELFzYmB09USv8',
+    apiKey: '',
     appId: '1:17050559753:ios:48ebe191a2ae90a32e5fd8',
     messagingSenderId: '17050559753',
     projectId: 'eventlyapp-c2790',
@@ -69,7 +69,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyD9m5JqTfzU4pr2nbGv_ufALs-AiwJPPXA',
+    apiKey: '',
     appId: '1:17050559753:web:bec36e1f4e3e5da02e5fd8',
     messagingSenderId: '17050559753',
     projectId: 'eventlyapp-c2790',
